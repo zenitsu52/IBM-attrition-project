@@ -176,10 +176,10 @@ Hyperparameter Tuning → Final Predictions → Performance Evaluation
 
 ## 👨‍💻 Author
 
-**Sahil Vikas Gawade**
+**Name** : **Sahil Vikas Gawade**
 
-- LinkedIn: (https://www.linkedin.com/in/sahilgawade07/)
-- GitHub: (https://github.com/zenitsu52)
+- LinkedIn: https://www.linkedin.com/in/sahilgawade07/
+- GitHub: https://github.com/zenitsu52
 
 ## 🙏 Acknowledgments
 
